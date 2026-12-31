@@ -1,9 +1,5 @@
 # Optimization Algorithms – WS2526
-
-**Date:** April 2026
 ---
-
-## 1. Programming Exercise
 
 ### Placement Strategy: Bottom–Left
 The algorithm places rectangles using the classical **Bottom–Left heuristic**.
